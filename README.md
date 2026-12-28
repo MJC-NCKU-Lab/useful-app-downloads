@@ -6,7 +6,7 @@ The finished programs, ready to install. Their update buttons get new versions f
 
 | Program | What it does | macOS 11 or later | Windows 10 / 11, 64-bit | Linux x86_64 |
 |---|---|---|---|---|
-| **Anyport** | SSH, Telnet and serial client with a file sidebar | [`.dmg`](Anyport/Anyport_v0.1.5.dmg) | [`.zip`](Anyport/Anyport_v0.1.5.zip) | [`.tar.gz`](Anyport/Anyport_v0.1.5.tar.gz) |
+| **Anyport** | SSH, Telnet and serial client with a file sidebar | [`.dmg`](Anyport/Anyport_v0.1.6.dmg) | [`.zip`](Anyport/Anyport_v0.1.6.zip) | [`.tar.gz`](Anyport/Anyport_v0.1.6.tar.gz) |
 | **Chemvas** | draws chemical structures and reaction schemes | [`.dmg`](Chemvas/Chemvas_v0.4.3.dmg) | [`.zip`](Chemvas/Chemvas_v0.4.3.zip) | [`.tar.gz`](Chemvas/Chemvas_v0.4.3.tar.gz) |
 | **ChemView** | builds molecules and shows calculation results | [`.dmg`](ChemView/ChemView_v1.5.7.dmg) | [`.zip`](ChemView/ChemView_v1.5.7.zip) | [`.tar.gz`](ChemView/ChemView_v1.5.7.tar.gz) |
 
