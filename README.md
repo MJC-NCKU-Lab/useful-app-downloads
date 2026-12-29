@@ -8,7 +8,7 @@ The finished programs, ready to install. Their update buttons get new versions f
 |---|---|---|---|---|
 | **Anyport** | SSH, Telnet and serial client with a file sidebar | [`.dmg`](Anyport/Anyport_v0.1.7.dmg) | [`.zip`](Anyport/Anyport_v0.1.7.zip) | [`.tar.gz`](Anyport/Anyport_v0.1.7.tar.gz) |
 | **Chemvas** | draws chemical structures and reaction schemes | [`.dmg`](Chemvas/Chemvas_v0.4.3.dmg) | [`.zip`](Chemvas/Chemvas_v0.4.3.zip) | [`.tar.gz`](Chemvas/Chemvas_v0.4.3.tar.gz) |
-| **ChemView** | builds molecules and shows calculation results | [`.dmg`](ChemView/ChemView_v1.5.7.dmg) | [`.zip`](ChemView/ChemView_v1.5.7.zip) | [`.tar.gz`](ChemView/ChemView_v1.5.7.tar.gz) |
+| **ChemView** | builds molecules and shows calculation results | [`.dmg`](ChemView/ChemView_v1.5.8.dmg) | [`.zip`](ChemView/ChemView_v1.5.8.zip) | [`.tar.gz`](ChemView/ChemView_v1.5.8.tar.gz) |
 
 ChemView also runs in a browser: download [`ChemView.html`](ChemView/ChemView.html) and open it.
 
