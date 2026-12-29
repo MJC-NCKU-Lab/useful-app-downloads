@@ -6,7 +6,7 @@
 
 | 程式 | 用途 | macOS 11 以上 | Windows 10 / 11，64 位元 | Linux x86_64 |
 |---|---|---|---|---|
-| **Anyport** | SSH、Telnet、序列埠連線工具，附檔案側邊欄 | [`.dmg`](Anyport/Anyport_v0.1.6.dmg) | [`.zip`](Anyport/Anyport_v0.1.6.zip) | [`.tar.gz`](Anyport/Anyport_v0.1.6.tar.gz) |
+| **Anyport** | SSH、Telnet、序列埠連線工具，附檔案側邊欄 | [`.dmg`](Anyport/Anyport_v0.1.7.dmg) | [`.zip`](Anyport/Anyport_v0.1.7.zip) | [`.tar.gz`](Anyport/Anyport_v0.1.7.tar.gz) |
 | **Chemvas** | 繪製化學結構與反應式 | [`.dmg`](Chemvas/Chemvas_v0.4.3.dmg) | [`.zip`](Chemvas/Chemvas_v0.4.3.zip) | [`.tar.gz`](Chemvas/Chemvas_v0.4.3.tar.gz) |
 | **ChemView** | 建構分子並檢視計算結果 | [`.dmg`](ChemView/ChemView_v1.5.7.dmg) | [`.zip`](ChemView/ChemView_v1.5.7.zip) | [`.tar.gz`](ChemView/ChemView_v1.5.7.tar.gz) |
 
