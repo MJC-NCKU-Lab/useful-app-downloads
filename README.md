@@ -6,9 +6,9 @@ The finished programs, ready to install. Their update buttons get new versions f
 
 | Program | What it does | macOS 11 or later | Windows 10 / 11, 64-bit | Linux x86_64 |
 |---|---|---|---|---|
-| **Anyport** | SSH, Telnet and serial client with a file sidebar | [`.dmg`](Anyport/Anyport_v0.1.7.dmg) | [`.zip`](Anyport/Anyport_v0.1.7.zip) | [`.tar.gz`](Anyport/Anyport_v0.1.7.tar.gz) |
-| **Chemvas** | draws chemical structures and reaction schemes | [`.dmg`](Chemvas/Chemvas_v0.4.3.dmg) | [`.zip`](Chemvas/Chemvas_v0.4.3.zip) | [`.tar.gz`](Chemvas/Chemvas_v0.4.3.tar.gz) |
-| **ChemView** | builds molecules and shows calculation results | [`.dmg`](ChemView/ChemView_v1.5.8.dmg) | [`.zip`](ChemView/ChemView_v1.5.8.zip) | [`.tar.gz`](ChemView/ChemView_v1.5.8.tar.gz) |
+| **Anyport** | SSH, Telnet and serial client with a file sidebar | [`.dmg`](Anyport/Anyport_v0.1.8.dmg) | [`.zip`](Anyport/Anyport_v0.1.8.zip) | [`.tar.gz`](Anyport/Anyport_v0.1.8.tar.gz) |
+| **Chemvas** | draws chemical structures and reaction schemes | [`.dmg`](Chemvas/Chemvas_v0.4.4.dmg) | [`.zip`](Chemvas/Chemvas_v0.4.4.zip) | [`.tar.gz`](Chemvas/Chemvas_v0.4.4.tar.gz) |
+| **ChemView** | builds molecules and shows calculation results | [`.dmg`](ChemView/ChemView_v1.5.9.dmg) | [`.zip`](ChemView/ChemView_v1.5.9.zip) | [`.tar.gz`](ChemView/ChemView_v1.5.9.tar.gz) |
 
 ChemView also runs in a browser: download [`ChemView.html`](ChemView/ChemView.html) and open it.
 
